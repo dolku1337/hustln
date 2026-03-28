@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinoy Hustle | Streetwear & Vape Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🇵🇭 HUSTLE</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">PINOY <span class="neon-green">HUSTLE</span></h1>
+            <p class="hero-subtitle">Street certified. Vape loaded. Ready to cop?</p>
+            <div class="hero-buttons">
+                <button class="cta-button primary" onclick="scrollToShop()">SHOP NOW</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-vape"></div>
+            <div class="floating-cap"></div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <!-- PERFECT 5-CATEGORY LAYOUT -->
+<section id="categories" class="categories">
+    <div class="container">
+        <h2 class="section-title">CATEGORIES</h2>
+        <div class="categories-grid">
+            <div class="category-card" data-category="vape">
+                <div class="category-icon">🚬</div>
+                <h3>Vapes</h3>
+                <p>Pods & disposables</p>
+            </div>
+            <div class="category-card" data-category="necklace">
+                <div class="category-icon">💎</div>
+                <h3>Necklaces</h3>
+                <p>Cuban links</p>
+            </div>
+            <div class="category-card" data-category="shirts">
+                <div class="category-icon">👕</div>
+                <h3>Tops</h3>
+                <p>Shirts & hoodies</p>
+            </div>
+            <div class="category-card" data-category="caps">
+                <div class="category-icon">🧢</div>
+                <h3>Caps</h3>
+                <p>Y2K fitted</p>
+            </div>
+            <div class="category-card" data-category="sneakers">
+                <div class="category-icon">👟</div>
+                <h3>Sneakers</h3>
+                <p>Samba drops</p>
+            </div>
+        </div>
+        <!-- NEW: "View All" button -->
+        <div style="text-align: center; margin-top: 2rem;">
+            <button class="cta-button secondary" onclick="filterProducts('all')">VIEW ALL (10+)</button>
+        </div>
+    </div>
+</section>
+
+    <!-- Featured Products -->
+    <section id="shop" class="products">
+        <div class="container">
+            <h2 class="section-title">HUSTLE PICKS</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h3>YOUR CART</h3>
+                <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-total">
+                <h4>Total: <span id="cartTotal">₱0</span></h4>
+            </div>
+            <button class="checkout-btn">CHECKOUT</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🇵🇭 HUSTLE</h3>
+                    <p>Street certified since 2026</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#"><i class="fab fa-instagram"></i> @pinoyhustle</a>
+                    <a href="#"><i class="fab fa-tiktok"></i> @pinoyhustleph</a>
+                    <a href="#"><i class="fab fa-whatsapp"></i> 0999-HUSTLE</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pinoy Hustle. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
